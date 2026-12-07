@@ -60,7 +60,7 @@
 
             <div class=" min-w-full h-full snap-center head-bg-3 flex items-center justify-center transition-opacity   duration-1000"
                 style="background-image: url('storage/photos/manikin_swimmer_down_view.jpg')" id="head1">
-                <img src="./storage/logo/blogo.png" ondblclick="ee(this)" class="md:w-[12.5%] w-[50%] h-auto"
+                <img src="{{ \App\Support\SiteBranding::logoPath() }}" ondblclick="ee(this)" class="md:w-[12.5%] w-[50%] h-auto"
                     alt="">
             </div>
 
@@ -102,7 +102,7 @@
 
             <div class=" min-w-full h-full snap-center head-bg-3 flex items-center justify-center transition-opacity   duration-1000"
                 id="head1">
-                <img src="./storage/logo/blogo.png" ondblclick="ee(this)" class="md:w-[12.5%] w-[50%] h-auto"
+                <img src="{{ \App\Support\SiteBranding::logoPath() }}" ondblclick="ee(this)" class="md:w-[12.5%] w-[50%] h-auto"
                     alt="">
             </div>
         </div>

@@ -10,7 +10,7 @@ Championships 2023 | Competitions |
 
     <div class="h-full w-full overflow-hidden relative">
         <div class="absolute top-0 right-0 w-full h-full head-bg-3 flex items-center justify-center ">
-            <img src="/storage/logo/blogo.png" class="w-[10%] hidden md:block" alt="">
+            <img src="{{ \App\Support\SiteBranding::logoPath() }}" class="w-[10%] hidden md:block" alt="">
             <div class="md:border-l-2 border-white md:ml-12 md:pl-12 py-8 text-center">
                 <h2 class="md:text-6xl text-4xl font-bold text-white mt-5 lg:mt-0">Championships 2023</h2>
                 <p class="text-white">Presented by Chloe Warr</p>
