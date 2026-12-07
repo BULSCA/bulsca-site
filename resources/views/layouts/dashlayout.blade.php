@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/png" href="/storage/logo/blogo.png" />
+  <link rel="icon" type="image/png" href="{{ \App\Support\SiteBranding::logoPath() }}" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="{{ asset('css/app.css') }}?{{ config('version.hash') }}">
   <title>@yield('title') BULSCA</title>

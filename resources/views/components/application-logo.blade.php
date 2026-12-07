@@ -1,1 +1,1 @@
-<img src="/storage/logo/blogo.png" class="h-36 w-36" alt="">
+<img src="{{ \App\Support\SiteBranding::logoPath() }}" class="h-36 w-36" alt="">

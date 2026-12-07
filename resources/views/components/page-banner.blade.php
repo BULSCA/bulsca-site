@@ -1,7 +1,7 @@
 @props([
     'title' => '',
     'subtitle' => '',
-    'logo' => '/storage/logo/blogo.png',
+    'logo' => \App\Support\SiteBranding::logoPath(),
     'height' => 'h-[40vh]',
     'snowContainer' => false,
     'backgroundImage' => null,
