@@ -4,6 +4,15 @@
     Championships | Competitions |
 @endsection
 
+@php
+    $logo = fn (string $path) => asset(
+        file_exists(public_path($path)) ? $path : 'storage/logo/blogo.png'
+    );
+
+    $ogLogo = $logo('storage/photos/champs/2027/champs-logo.JPG');
+    $bannerLogo = $logo('storage/photos/champs/2027/champs-logo-2.JPG');
+@endphp
+
 @section('content')
     <x-page-banner
     title="Championships"
@@ -15,13 +24,13 @@
         <div class="image-link-group">
 
             <div class=" image-link "
-                style="background-image: url(/storage/photos/champs/2026/champs-logo.JPG); background-size: contain">
-                <a href="{{ route('champs.2026') }}" class=" ">Champs 2026 Info</a>
+                style="background-image: src="{{ $bannerLogo }}"; background-size: contain">
+                <a href="{{ route('champs.2027') }}" class=" ">Champs 2027 Info</a>
             </div>
 
             <div class=" image-link "
-                style="background-image: url(/storage/photos/champs/2026/champs-logo-2.JPG); background-size: contain">
-                <a href="{{ route('champs.2026') }}#entries" class=" ">Champs 2026 Entries</a>
+                style="background-image: src="{{ $bannerLogo }}"; background-size: contain">
+                <a href="{{ route('champs.2027') }}#entries" class=" ">Champs 2027 Entries</a>
             </div>
 
         </div>
